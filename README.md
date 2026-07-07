@@ -18,8 +18,3 @@
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logoColor=white)
 
 ---
-
-<div align="center">
-  <h3>🔥 My Coding Streak</h3>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Asikraam&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
